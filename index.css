@@ -1,6 +1,7 @@
 body{
     text-align: center;
     align-items: center;
+    font-family: "Roboto", sans-serif;
 }
 .hero{
     width:570px;
