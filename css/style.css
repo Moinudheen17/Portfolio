@@ -3,6 +3,7 @@ body {
     font-family: 'Roboto', sans-serif;
     font-size: 21px;
     font-weight: 300;
+    margin:0;
 }
 
 .container {
@@ -53,4 +54,16 @@ a:focus {
 
 .small-text {
     font-size: 16px;
+} 
+#t1{
+   background-color: #d7d7d7; 
+    padding:100px 0;
+}
+#t2{
+    background: #FFEAEA;
+    padding: 100px 0;
+}
+#t3{
+    background: #EAF9FF;
+    padding: 100px 0;
 }
