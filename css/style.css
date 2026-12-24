@@ -73,15 +73,27 @@ section {
     color: #fff;
     background: #252525;
 }
-.btn{
+
+.btn {
     display: inline-block;
-    margin-top: 20px;
-    background-color: #99D930;
-    color:#252525;
+    color: #252525;
     text-decoration: none;
-    padding: 5px 10px;
-    }
-.btn:hover,.btn:focus{
-    background-color: #252525;
-    color:#fff;
+    background: #99D930;
+    padding: 10px 25px;
+    margin-top: 25px;
+}
+
+.btn:hover,
+.btn:focus {
+    background: #252525;
+    color: #fff;
+}
+h2 {
+    font-size: 42px;
+    margin-top: 0;
+    box-sizing: border-box;
+    border-top: 1px solid #c4c4c4;
+    border-bottom: 1px solid #c4c4c4;
+    padding: 20px 0;
+    margin-bottom: 20px;
 }
