@@ -3,7 +3,7 @@ body {
     font-family: 'Roboto', sans-serif;
     font-size: 21px;
     font-weight: 300;
-    margin:0;
+    margin: 0;
 }
 
 .container {
@@ -26,7 +26,7 @@ h2 .bold-text {
 
 h1,
 h2 {
-    font-weight: 300;
+    font-weight: 300; 
 }
 
 h1 {
@@ -55,15 +55,16 @@ a:focus {
 .small-text {
     font-size: 16px;
 } 
-#t1{
-   background-color: #d7d7d7; 
-    padding:100px 0;
-}
-#t2{
-    background: #FFEAEA;
+
+header,
+section {
     padding: 100px 0;
 }
-#t3{
-    background: #EAF9FF;
-    padding: 100px 0;
+header{
+    background: #252525;
+    color:#FFF;
+}
+.articles{
+     background: #252525;
+    color:#FFF;
 }
