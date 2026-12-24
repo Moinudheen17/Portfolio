@@ -31,10 +31,12 @@ h2 {
 
 h1 {
     font-size: 60px;
+    margin-top: 0;
 }
 
 h2 {
     font-size: 42px;
+    margin-top: 0;
 }
 
 h3 {
@@ -71,8 +73,15 @@ section {
     color: #fff;
     background: #252525;
 }
-
-h1,
-h2 {
-    margin-top: 0;
+.btn{
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #99D930;
+    color:#252525;
+    text-decoration: none;
+    padding: 5px 10px;
+    }
+.btn:hover,.btn:focus{
+    background-color: #252525;
+    color:#fff;
 }
