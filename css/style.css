@@ -40,6 +40,11 @@ h2 {
 h3 {
     font-size: 36px;
     font-weight: 900;
+    margin-bottom: 0;
+}
+
+p {
+    margin-bottom: 0;
 }
 
 a {
@@ -54,17 +59,20 @@ a:focus {
 
 .small-text {
     font-size: 16px;
+    margin-top: 5px;
 } 
 
 header,
 section {
     padding: 100px 0;
 }
-header{
+
+.inverse {
+    color: #fff;
     background: #252525;
-    color:#FFF;
 }
-.articles{
-     background: #252525;
-    color:#FFF;
+
+h1,
+h2 {
+    margin-top: 0;
 }
