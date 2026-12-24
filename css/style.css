@@ -11,32 +11,24 @@ body {
     margin: 0 auto;
 }
 
-.bold-text {
-    font-weight: 900;
-    display: block;
-}
-
-h1 .bold-text {
-    font-size: 80px;
-}
-
-h2 .bold-text {
-    font-size: 60px;
-}
-
 h1,
 h2 {
     font-weight: 300; 
 }
 
 h1 {
-    font-size: 60px;
+    font-size: 80px;
     margin-top: 0;
 }
 
 h2 {
-    font-size: 42px;
+    font-size: 60px;
     margin-top: 0;
+    border-top: solid 1px #c4c4c4;
+    border-bottom: solid 1px #c4c4c4;
+    
+    padding: 20px 0;
+    margin-bottom: 20px;
 }
 
 h3 {
@@ -88,12 +80,7 @@ section {
     background: #252525;
     color: #fff;
 }
-h2 {
-    font-size: 42px;
-    margin-top: 0;
-    box-sizing: border-box;
-    border-top: 1px solid #c4c4c4;
-    border-bottom: 1px solid #c4c4c4;
-    padding: 20px 0;
-    margin-bottom: 20px;
+.accent-text{
+    color:#99D930;
+    font-weight: 900;
 }
